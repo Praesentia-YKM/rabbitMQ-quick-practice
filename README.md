@@ -1,0 +1,1 @@
+# rabbitMQ-quick-practice
